@@ -24,17 +24,24 @@ export const NAVIGATION_GROUPS_MAP: NavigationGroup[] = [
         order: 1,
     },
     {
+        id: 'maestros',
+        title: 'Maestros',
+        type: 'collapsable',
+        icon: 'heroicons_outline:rectangle-group',
+        order: 2,
+    },
+    {
         id: 'seguridad',
         title: 'Seguridad',
         type: 'collapsable',
         icon: 'heroicons_outline:shield-check',
-        order: 2,
+        order: 3,
     },
     {
         id: 'sistema',
         title: 'Sistema',
         type: 'collapsable',
         icon: 'heroicons_outline:cog-6-tooth',
-        order: 3,
+        order: 4,
     },
 ];

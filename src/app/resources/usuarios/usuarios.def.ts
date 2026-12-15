@@ -7,6 +7,7 @@ import { USUARIOS_GRID_DEF } from './grid/usuarios.grid';
 import { USUARIOS_I18N_DEF } from './i18n/usuarios.i18n';
 import { USUARIOS_NAV_DEF } from './navigation/usuarios.nav';
 import { CrudDef } from '@fwk/core';
+import { PREFIX_DOMAIN_API } from 'environments/environment';
 
 export const USUARIOS_DEF: CrudDef = { 
     name: 'USUARIOS',
@@ -32,7 +33,7 @@ export const USUARIOS_DEF: CrudDef = {
     security: USUARIOS_SECURITY_DEF,
     ws: {
         key: 'USUARIOS_CRUD_URL',
-        url: 'assets/mocks/usuarios.json'
+        url: PREFIX_DOMAIN_API + 'users/'
     },
     dialogConfig: {
         width: '400px'

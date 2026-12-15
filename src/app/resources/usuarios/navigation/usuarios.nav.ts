@@ -6,5 +6,5 @@ export const USUARIOS_NAV_DEF: NavigationDef = {
   url: '/users',
   icon: 'heroicons_outline:users',
   group: 'seguridad',
-  showInMenu: true
+  showInMenu: false
 };

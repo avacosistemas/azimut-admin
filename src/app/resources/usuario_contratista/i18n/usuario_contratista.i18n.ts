@@ -1,0 +1,41 @@
+import { I18n } from '@fwk/core';
+
+export const USUARIO_CONTRATISTA_I18N_DEF: I18n = {
+    name: 'USUARIO_CONTRATISTA_I18N_DEF',
+    lang: 'es',
+    words: {
+        page_title: 'Usuarios Contratista',
+        usuario_contratista_nav_def: 'Usuarios Contratista',
+        usuario_contratista_create_form_fields_def_field_id: 'Id',
+        usuario_contratista_create_form_fields_def_field_username: 'Username',
+        usuario_contratista_create_form_fields_def_field_name: 'Nombre',
+        usuario_contratista_create_form_fields_def_field_lastname: 'Apellido',
+        usuario_contratista_create_form_fields_def_field_email: 'Email',
+        usuario_contratista_update_form_fields_def_field_id: 'Id',
+        usuario_contratista_update_form_fields_def_field_username: 'Username',
+        usuario_contratista_update_form_fields_def_field_name: 'Nombre',
+        usuario_contratista_update_form_fields_def_field_lastname: 'Apellido',
+        usuario_contratista_update_form_fields_def_field_email: 'Email',
+        usuario_contratista_read_form_fields_def_field_id: 'Id',
+        usuario_contratista_read_form_fields_def_field_username: 'Username',
+        usuario_contratista_read_form_fields_def_field_name: 'Nombre',
+        usuario_contratista_read_form_fields_def_field_lastname: 'Apellido',
+        usuario_contratista_read_form_fields_def_field_email: 'Email',
+        usuario_contratista_read_form_fields_def_field_enabled: 'Habilitado',
+        usuario_contratista_filter_form_fields_def_field_username: 'Username',
+        usuario_contratista_filter_form_fields_def_field_name: 'Nombre',
+        usuario_contratista_filter_form_fields_def_field_lastname: 'Apellido',
+        usuario_contratista_filter_form_fields_def_field_email: 'Email',
+        usuario_contratista_filter_form_fields_def_field_enabled: 'Habilitado',
+        usuario_contratista_filter_form_fields_def_field_admin: 'Admin',
+        usuario_contratista_grid_def_column_username: 'Username',
+        usuario_contratista_grid_def_column_name: 'Nombre',
+        usuario_contratista_grid_def_column_lastname: 'Apellido',
+        usuario_contratista_grid_def_column_email: 'Email',
+        usuario_contratista_grid_def_column_enabled: 'Habilitado',
+        usuario_contratista_grid_def_column_admin: 'Es admin',
+        usuario_contratista_action_reset_password: 'Restablecer Contraseña',
+        usuario_contratista_action_reset_password_confirm: '¿Está seguro de que desea restablecer la contraseña del usuario <strong>{{username}}</strong>?',
+        usuario_contratista_create_form_fields_def_field_contratista: 'Contratista'
+    }
+};

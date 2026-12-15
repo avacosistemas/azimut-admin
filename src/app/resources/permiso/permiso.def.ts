@@ -7,6 +7,7 @@ import { PERMISO_GRID_DEF } from './grid/permiso.grid';
 import { PERMISO_I18N_DEF } from './i18n/permiso.i18n';
 import { PERMISO_NAV_DEF } from './navigation/permiso.nav';
 import { CrudDef } from '@fwk/core';
+import { PREFIX_DOMAIN_API } from 'environments/environment';
 
 export const PERMISO_DEF: CrudDef = { 
     name: 'PERMISO',
@@ -32,7 +33,7 @@ export const PERMISO_DEF: CrudDef = {
     security: PERMISO_SECURITY_DEF,
     ws: {
         key: 'PERMISO_CRUD_URL',
-        url: 'assets/mocks/permisos.json'
+        url: PREFIX_DOMAIN_API + 'permissions'
     },
     dialogConfig: {
         width: '600px'

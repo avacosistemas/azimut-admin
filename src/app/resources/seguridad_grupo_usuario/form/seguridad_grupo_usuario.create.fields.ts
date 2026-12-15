@@ -1,4 +1,5 @@
 import { DynamicField } from "@fwk/core";
+import { PREFIX_DOMAIN_API } from "environments/environment";
 
 export const SEGURIDAD_GRUPO_USUARIO_CREATE_FORM_FIELDS_DEF: DynamicField<any>[] = [
   {
@@ -18,7 +19,7 @@ export const SEGURIDAD_GRUPO_USUARIO_CREATE_FORM_FIELDS_DEF: DynamicField<any>[]
         name: 'grupo'
       },
       defaultShow: 20,
-      url: 'assets/mocks/seguridad_grupo.json'
+      url: PREFIX_DOMAIN_API + 'profiles'
     }
   },
 

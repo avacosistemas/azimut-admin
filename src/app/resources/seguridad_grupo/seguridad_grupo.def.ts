@@ -7,6 +7,7 @@ import { SEGURIDAD_GRUPO_GRID_DEF } from './grid/seguridad_grupo.grid';
 import { SEGURIDAD_GRUPO_I18N_DEF } from './i18n/seguridad_grupo.i18n';
 import { SEGURIDAD_GRUPO_NAV_DEF } from './navigation/seguridad_grupo.nav';
 import { CrudDef } from '@fwk/core';
+import { PREFIX_DOMAIN_API } from 'environments/environment';
 
 export const SEGURIDAD_GRUPO_DEF: CrudDef = { 
     name: 'SEGURIDAD_GRUPO',
@@ -32,7 +33,7 @@ export const SEGURIDAD_GRUPO_DEF: CrudDef = {
     security: SEGURIDAD_GRUPO_SECURITY_DEF,
     ws: {
         key: 'SEGURIDAD_GRUPO_CRUD_URL',
-        url: 'assets/mocks/seguridad_grupo.json'
+        url: PREFIX_DOMAIN_API + 'profiles'
     },
     dialogConfig: {
         width: '400px'
@@ -43,5 +44,5 @@ export const SEGURIDAD_GRUPO_DEF: CrudDef = {
         page: 0,
         pageSize: 10
     },
-    cancelInitSearch: false
+    cancelInitSearch: false,
 };

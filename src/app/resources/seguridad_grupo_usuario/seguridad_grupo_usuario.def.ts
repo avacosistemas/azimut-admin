@@ -5,6 +5,7 @@ import { SEGURIDAD_GRUPO_USUARIO_GRID_DEF } from './grid/seguridad_grupo_usuario
 import { SEGURIDAD_GRUPO_USUARIO_I18N_DEF } from './i18n/seguridad_grupo_usuario.i18n';
 import { SEGURIDAD_GRUPO_USUARIO_NAV_DEF } from './navigation/seguridad_grupo_usuario.nav';
 import { CrudDef } from '@fwk/core';
+import { PREFIX_DOMAIN_API } from 'environments/environment';
 
 export const SEGURIDAD_GRUPO_USUARIO_DEF: CrudDef = { 
     name: 'SEGURIDAD_GRUPO_USUARIO',
@@ -24,14 +25,14 @@ export const SEGURIDAD_GRUPO_USUARIO_DEF: CrudDef = {
     security: SEGURIDAD_GRUPO_USUARIO_SECURITY_DEF,
     ws: {
         key: 'SEGURIDAD_GRUPO_USUARIO_CRUD_URL',
-        url: 'assets/mocks/seguridad_grupo_usuario.json'
+        url: PREFIX_DOMAIN_API + 'acceso'
     },
     dialogConfig: {
         width: '600px'
     },
-    filterInMemory: true,
+    filterInMemory: false,
     backButton: true,
-    serverPagination: false,
+    serverPagination: true,
     pagination: {
         page: 0,
         pageSize: 10

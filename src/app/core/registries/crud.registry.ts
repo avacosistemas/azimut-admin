@@ -6,6 +6,46 @@ export const CRUD_MODULES: CrudModuleDefinition[] = [
         loader: () => import('app/resources/permiso/permiso.def')
     },
     {
+        path: 'sector',
+        loader: () => import('../../resources/sector/sector.def')
+    },
+    {
+        path: 'nivel',
+        loader: () => import('../../resources/nivel/nivel.def')
+    },
+    {
+        path: 'local',
+        loader: () => import('../../resources/local/local.def')
+    },
+    {
+        path: 'cliente',
+        loader: () => import('../../resources/cliente/cliente.def')
+    },
+    {
+        path: 'obra',
+        loader: () => import('../../resources/obra/obra.def')
+    },
+    {
+        path: 'visita',
+        loader: () => import('../../resources/visita/visita.def')
+    },
+    {
+        path: 'observacion',
+        loader: () => import('../../resources/observacion/observacion.def')
+    },
+    {
+        path: 'asignacionobracontratista',
+        loader: () => import('../../resources/asignacion_obra_contratista/asignacion_obra_contratista.def')
+    },
+    {
+        path: 'contratista',
+        loader: () => import('../../resources/contratista/contratista.def')
+    },
+    {
+        path: 'rubro',
+        loader: () => import('../../resources/rubro/rubro.def')
+    },
+    {
         path: 'seguridadgrupo',
         loader: () => import('app/resources/seguridad_grupo/seguridad_grupo.def')
     },
@@ -20,6 +60,18 @@ export const CRUD_MODULES: CrudModuleDefinition[] = [
     {
         path: 'users',
         loader: () => import('app/resources/usuarios/usuarios.def')
+    },
+    {
+        path: 'usuariocliente',
+        loader: () => import('../../resources/usuario_cliente/usuario_cliente.def')
+    },
+    {
+        path: 'usuariocontratista',
+        loader: () => import('../../resources/usuario_contratista/usuario_contratista.def')
+    },
+    {
+        path: 'usuarioazimut',
+        loader: () => import('../../resources/usuario_azimut/usuario_azimut.def')
     },
 ];
 
