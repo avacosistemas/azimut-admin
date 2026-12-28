@@ -20,7 +20,7 @@ export const environment = {
         refreshToken: PREFIX_DOMAIN_API + 'refresh',
         forgotPassword: PREFIX_DOMAIN_API + 'password/reset',
         resetPassword: PREFIX_DOMAIN_API + 'password/reset',
-        changePassword: null,
+        changePassword: PREFIX_DOMAIN_API + 'password/update',
         signUp: PREFIX_DOMAIN_API + 'auth/sign-up'
     },
 
