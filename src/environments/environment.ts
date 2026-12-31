@@ -3,7 +3,7 @@ export const PREFIX_DOMAIN_WEB = 'https://www.example.com/';
 export const PREFIX_STATS_API = PREFIX_DOMAIN_API + 'estadisticas/';
 
 export const environment = {
-    version: '1.0.50',
+    version: '1.0.59',
     production: true,
     security: true,
     dummyServices: false,
@@ -21,7 +21,7 @@ export const environment = {
         forgotPassword: PREFIX_DOMAIN_API + 'password/reset',
         resetPassword: PREFIX_DOMAIN_API + 'password/reset',
         changePassword: PREFIX_DOMAIN_API + 'password/update',
-        signUp: PREFIX_DOMAIN_API + 'auth/sign-up'
+        // signUp: PREFIX_DOMAIN_API + 'auth/sign-up'
     },
 
     // MOCK API
